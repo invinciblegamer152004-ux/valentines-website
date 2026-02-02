@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Be My Valentine 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Screen 1 -->
+<section class="screen active" id="screen1">
+  <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" class="gif">
+  <h1>Hey You 💕</h1>
+  <p>Someone has something special to ask...</p>
+  <button onclick="startExperience()">Continue 💌</button>
+</section>
+
+<!-- Screen 2 -->
+<section class="screen" id="screen2">
+  <img src="https://media.giphy.com/media/l0MYyda8S9ghzNebm/giphy.gif" class="gif">
+  <h1 id="typeText"></h1>
+</section>
+
+<!-- Screen 3 -->
+<section class="screen" id="screen3">
+  <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif" class="gif">
+  <h1>Will you be my Valentine? 💖</h1>
+  <div class="buttons">
+    <button id="yesBtn">YES 💕</button>
+    <button id="noBtn">NO 💔</button>
+  </div>
+</section>
+
+<!-- Screen 4 -->
+<section class="screen" id="screen4">
+  <img src="https://media.giphy.com/media/l4FGpP4lxGGgK5CBW/giphy.gif" class="gif big">
+  <h1>YAYYYY 🥰</h1>
+  <p>You just made this Valentine’s Day unforgettable 💞</p>
+</section>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop preload="auto">
+  <source src="https://www.bensound.com/bensound-music/bensound-cute.mp3" type="audio/mpeg">
+</audio>
+
+
+
+<div id="effects"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
